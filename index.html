@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Formulario de Cliente</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js"></script>
+</head>
+<body>
+<form>
+    <label for="run">Run:</label>
+    <input type="text" id="run" name="run"><br>
+
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre"><br>
+
+    <label for="apellido">Apellido:</label>
+    <input type="text" id="apellido" name="apellido"><br>
+
+    <label for="direccion">Dirección:</label>
+    <input type="text" id="direccion" name="direccion"><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email"><br>
+
+    <label for="plan">Plan:</label>
+    <select id="plan" name="plan">
+        <option value="S">PLAN S</option>
+        <option value="M">PLAN M</option>
+        <option value="L">PLAN L</option>
+        <option value="XL">PLAN XL</option>
+    </select><br>
+
+    <label for="cantidad">Cantidad de planes:</label>
+    <input type="number" id="cantidad" name="cantidad"><br>
+
+    <label for="valor">Valor total:</label>
+    <input type="text" id="valor" name="valor" placeholder=""><br>
+
+    <input type="submit" value="Guardar">
+    <input type="reset" value="Limpiar">
+</form>
+</body>
+</html>
